@@ -1,42 +1,36 @@
-import { Trophy, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
+
+const GRL_OPTIONS = [
+  { label: "126 o más", href: "#liga-1" },
+  { label: "120 a 125", href: "#liga-3" },
+];
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden">
-      {/* Fondo decorativo */}
-      <div className="absolute inset-0 bg-grid [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
-      <div className="absolute -top-40 left-1/2 h-80 w-[40rem] -translate-x-1/2 rounded-full bg-primary/20 blur-[120px]" />
-
-      <div className="relative mx-auto flex max-w-5xl flex-col items-center px-6 py-24 text-center sm:py-32">
-        <span className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/60 px-4 py-1.5 text-xs font-medium text-muted-foreground">
-          <Trophy className="h-3.5 w-3.5 text-primary" />
-          Liga de Markilocuras · FC Mobile
-        </span>
-
-        <h1 className="mt-6 text-4xl font-black uppercase tracking-tight sm:text-6xl lg:text-7xl">
-          Reclutamiento{" "}
-          <span className="bg-gradient-to-r from-primary to-emerald-300 bg-clip-text text-transparent">
-            de Liga
-          </span>
+    <section className="px-5 py-16 text-center md:py-28">
+      <div className="mx-auto flex max-w-5xl flex-col items-center">
+        <p className="text-sm font-semibold text-muted-foreground">LIGAS DE FC MOBILE</p>
+        <h1 className="mt-5 font-display text-[2.75rem] font-bold leading-[1.05] md:text-7xl">
+          Gana 10k joyas cada semana
         </h1>
-
-        <p className="mt-6 max-w-2xl text-base text-muted-foreground sm:text-lg">
-          Únete al competitivo más exigente de FC Mobile. Demuestra tu nivel,
-          escala posiciones y conviértete en parte de la comunidad
-          <span className="font-semibold text-foreground"> MARKILOCURAS</span>.
+        <p className="mt-5 max-w-2xl text-base text-muted-foreground md:text-lg">
+          Entra a Los Exitosos, primera y segunda división. Elige tu liga según tu GRL.
         </p>
+        <Button size="lg" asChild className="mt-5 w-full sm:w-auto">
+          <a href="#ligas">Quiero entrar a la liga</a>
+        </Button>
 
-        <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row">
-          <Button size="lg" asChild>
-            <a href="#ligas">
-              Ver ligas disponibles
-              <ChevronDown className="h-4 w-4" />
+        <p className="mt-6 text-sm font-semibold">¿Qué GRL tienes? (mínimo 120)</p>
+        <div className="mt-3 flex w-full max-w-sm gap-2">
+          {GRL_OPTIONS.map((option) => (
+            <a
+              key={option.href}
+              href={option.href}
+              className="flex-1 rounded-full border border-border px-4 py-3 text-sm font-semibold transition-colors hover:bg-accent"
+            >
+              {option.label}
             </a>
-          </Button>
-          <span className="text-sm text-muted-foreground">
-            3 ligas · cupos limitados
-          </span>
+          ))}
         </div>
       </div>
     </section>

@@ -71,18 +71,18 @@ export function ApplicationModal({ league }) {
     <Dialog>
       <DialogTrigger asChild>
         <Button className="w-full" size="lg">
-          Postular
+          Quiero entrar a la liga
         </Button>
       </DialogTrigger>
 
-      <DialogContent>
+      <DialogContent className="max-h-[90dvh] w-[calc(100%-2.5rem)] max-w-md overflow-y-auto rounded-2xl">
         <DialogHeader>
-          <DialogTitle className="text-xl">
+          <DialogTitle className="font-display text-2xl leading-tight">
             Postular a{" "}
-            <span style={{ color: league.accent }}>{league.name}</span>
+            {league.name}
           </DialogTitle>
           <DialogDescription>
-            Completá tus datos del juego. El mensaje se genera automáticamente para que lo
+            Completa tus datos del juego. El mensaje se genera automáticamente para que lo
             envíes por WhatsApp.
           </DialogDescription>
         </DialogHeader>
@@ -129,7 +129,7 @@ export function ApplicationModal({ league }) {
               id="preview"
               readOnly
               value={message}
-              className="resize-none bg-secondary/40 text-muted-foreground"
+              className="resize-none text-muted-foreground"
               rows={4}
             />
           </div>
@@ -145,7 +145,7 @@ export function ApplicationModal({ league }) {
           >
             {copied ? (
               <>
-                <Check className="h-4 w-4 text-primary" /> ¡Copiado!
+                <Check className="h-4 w-4" /> ¡Copiado!
               </>
             ) : (
               <>
@@ -156,8 +156,7 @@ export function ApplicationModal({ league }) {
 
           <Button
             type="button"
-            variant="success"
-            className="w-full"
+                        className="w-full"
             onClick={handleWhatsApp}
           >
             <WhatsAppIcon className="h-4 w-4" /> Abrir WhatsApp

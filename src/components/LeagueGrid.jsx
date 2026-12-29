@@ -1,23 +1,18 @@
 import { LEAGUES } from "@/data/leagues";
 import { LeagueCard } from "@/components/LeagueCard";
+import { Section } from "@/components/Section";
 
 export function LeagueGrid() {
   return (
-    <section id="ligas" className="mx-auto max-w-6xl px-6 py-16 sm:py-24">
-      <div className="mb-12 text-center">
-        <h2 className="text-3xl font-black uppercase tracking-tight sm:text-4xl">
-          Elige tu liga
-        </h2>
-        <p className="mt-3 text-muted-foreground">
-          Cada liga tiene su nivel, sus beneficios y sus requisitos de GRL.
-        </p>
-      </div>
-
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+    <Section id="ligas" title="Elige tu liga">
+      <div className="grid gap-3 md:grid-cols-3 md:gap-6">
         {LEAGUES.map((league) => (
           <LeagueCard key={league.id} league={league} />
         ))}
       </div>
-    </section>
+      <p className="mt-6 text-center text-sm text-muted-foreground">
+        Para todas: WhatsApp, disponibilidad diaria y hacer puntos de liga.
+      </p>
+    </Section>
   );
 }
