@@ -1,5 +1,5 @@
 /**
- * Configuración de las 3 ligas de MARKILOCURAS.
+ * Configuración de las 2 ligas de MARKILOCURAS.
  * Editá libremente beneficios, requisitos o el GRL mínimo.
  */
 export const LEAGUES = [
@@ -11,27 +11,6 @@ export const LEAGUES = [
     grl: 126,
     summary: "Primera división, con los jugadores más sobresalientes.",
     description: "La primera división, donde solo están los jugadores más sobresalientes.",
-    benefits: [
-      "Liga consolidada en CAMPEON FC",
-      "Nivel de liga: 100 al final de temporada",
-      "Joyas: 10k semanales.",
-    ],
-    requirements: [
-      "GRL Mínimo: 126",
-      "Tener WhatsApp",
-      "Disponibilidad Diaria",
-      "Hacer puntos de liga",
-      "Jugar torneos diario (opcional).",
-    ],
-  },
-  {
-    id: "liga-2",
-    name: "LOS EXITOSOS 2",
-    tier: "LIGA 2",
-    accent: "#3b82f6",
-    grl: 126,
-    summary: "Segunda división, con jugadores sobresalientes.",
-    description: "La segunda división, donde solo están los jugadores más sobresalientes.",
     benefits: [
       "Liga consolidada en CAMPEON FC",
       "Nivel de liga: 100 al final de temporada",

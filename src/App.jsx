@@ -7,8 +7,8 @@ import { SocialLinks } from "@/components/SocialLinks";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
 const REASONS = [
-  { title: "10k joyas", description: "Cada semana en las ligas consolidadas." },
-  { title: "CAMPEON FC", description: "El nivel de liga que jugamos en la primera y segunda división." },
+  { title: "10k joyas", description: "Cada semana en la liga consolidada." },
+  { title: "CAMPEON FC", description: "El nivel de liga que jugamos en la primera división." },
   { title: "Nivel 100", description: "La meta al final de cada temporada." },
 ];
 

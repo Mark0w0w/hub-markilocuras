@@ -14,7 +14,7 @@ export function Hero() {
           Gana 10k joyas cada semana
         </h1>
         <p className="mt-5 max-w-2xl text-base text-muted-foreground md:text-lg">
-          Entra a Los Exitosos, primera y segunda división. Elige tu liga según tu GRL.
+          Entra a Los Exitosos. Elige tu liga según tu GRL.
         </p>
         <Button size="lg" asChild className="mt-5 w-full sm:w-auto">
           <a href="#ligas">Quiero entrar a la liga</a>

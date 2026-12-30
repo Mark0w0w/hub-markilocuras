@@ -5,7 +5,7 @@ import { Section } from "@/components/Section";
 export function LeagueGrid() {
   return (
     <Section id="ligas" title="Elige tu liga">
-      <div className="grid gap-3 md:grid-cols-3 md:gap-6">
+      <div className="grid gap-3 md:grid-cols-2 md:gap-6">
         {LEAGUES.map((league) => (
           <LeagueCard key={league.id} league={league} />
         ))}
